@@ -31,6 +31,7 @@
         <a href="#about">關於園區</a>
         <a href="#kiln">1200°C 柴窯</a>
         <a href="#zones">必逛區域</a>
+        <a href="#adventure">冒險任務</a>
         <a href="#diy">DIY 體驗</a>
         <a href="#guide">玩陶導覽</a>
         <a href="#checklist">賞陶集章</a>
@@ -169,6 +170,43 @@
             <h3>戶外休憩空間</h3>
             <p>綠意植栽與磚牆造景交織，適合散步拍照與親子同遊。</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Adventure Map & Missions -->
+    <section id="adventure" class="section adventure-section">
+      <div class="container">
+        <div class="adventure-intro">
+          <div class="clay-guide" aria-hidden="true"><span class="guide-spark">✦</span><span class="guide-face">•ᴗ•</span><span class="guide-cheek left"></span><span class="guide-cheek right"></span></div>
+          <div>
+            <p class="section-tag">WUGU ADVENTURE</p>
+            <h2>跟著陶陶，展開五穀冒險！</h2>
+            <p>嗨！我是陶陶。選一個想探索的地方，完成小任務，把你的冒險徽章收進圖鑑吧！</p>
+          </div>
+        </div>
+
+        <div class="adventure-map" aria-label="五穀文化村探索入口">
+          <a class="map-stop stop-one" href="#about"><span class="stop-icon">🏡</span><span class="stop-number">01</span><strong>認識五穀</strong><small>走進文化村</small></a>
+          <a class="map-stop stop-two" href="#kiln"><span class="stop-icon">🔥</span><span class="stop-number">02</span><strong>窯火研究所</strong><small>探索柴窯秘密</small></a>
+          <a class="map-stop stop-three" href="#diy"><span class="stop-icon">🏺</span><span class="stop-number">03</span><strong>陶藝工坊</strong><small>挑戰手作體驗</small></a>
+          <a class="map-stop stop-four" href="#visit"><span class="stop-icon">🌿</span><span class="stop-number">04</span><strong>村落散步</strong><small>規劃參觀路線</small></a>
+        </div>
+
+        <div class="mission-panel">
+          <div class="mission-heading">
+            <div><p class="section-tag">YOUR LITTLE QUEST</p><h3>今日冒險任務</h3></div>
+            <div class="mission-score"><strong id="adventure-count">0 / 4</strong><span>任務完成</span></div>
+          </div>
+          <div class="mission-progress"><span id="adventure-progress"></span></div>
+          <div class="mission-grid">
+            <article class="mission-card"><span class="mission-emoji">🧭</span><div><strong>初次報到</strong><p>認識五穀文化村的故事。</p></div><button type="button" data-adventure-task="village">完成任務</button></article>
+            <article class="mission-card"><span class="mission-emoji">🔥</span><div><strong>窯火觀察員</strong><p>探索 1200°C 柴窯與釉色。</p></div><button type="button" data-adventure-task="kiln">完成任務</button></article>
+            <article class="mission-card"><span class="mission-emoji">🎨</span><div><strong>玩陶新手</strong><p>看看陶藝 DIY 與成陶步驟。</p></div><button type="button" data-adventure-task="craft">完成任務</button></article>
+            <article class="mission-card"><span class="mission-emoji">🌟</span><div><strong>賞陶觀察家</strong><p>完成下方三項賞陶觀察集章。</p></div><button type="button" data-adventure-task="badge">完成任務</button></article>
+          </div>
+          <div id="adventure-reward" class="adventure-reward" aria-live="polite"><span class="reward-lock">🔒</span><span><strong>陶氣冒險家徽章</strong><small>完成 4 個任務即可解鎖！</small></span></div>
         </div>
       </div>
     </section>
@@ -420,6 +458,7 @@
   <script src="kiln-gacha.js"></script>
   <script src="clay-guide.js"></script>
   <script src="paw-checklist.js"></script>
+  <script src="adventure.js"></script>
   <script src="site-ui.js" defer></script>
 </body>
 </html>
