@@ -1,7 +1,6 @@
 // cursor-guide.js - 陶陶跟隨滑鼠的互動導覽員
 (() => {
   'use strict';
-  if (window.matchMedia('(pointer: coarse)').matches) return;
 
   const guide = document.createElement('div');
   guide.className = 'cursor-taotao';
@@ -18,10 +17,11 @@
   `;
   document.body.appendChild(guide);
 
-  let targetX = window.innerWidth - 110;
-  let targetY = window.innerHeight - 150;
+  let targetX = Math.max(12, window.innerWidth - 100);
+  let targetY = Math.max(12, window.innerHeight - 135);
   let currentX = targetX;
   let currentY = targetY;
+  guide.classList.add('is-following');
   let frame = 0;
 
   window.addEventListener('pointermove', (event) => {
