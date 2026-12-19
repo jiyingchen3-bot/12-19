@@ -992,3 +992,30 @@ body{background:#fff9ef;background-image:radial-gradient(#f5d9b8 1px,transparent
 .cursor-taotao-body{position:absolute;left:18px;top:65px;width:40px;height:34px;border-radius:12px 12px 15px 15px;background:#527c91;border:2px solid #365d70;text-align:center;line-height:29px;font-size:20px}
 @media(max-width:700px){.cursor-taotao{display:none}}
 @media(prefers-reduced-motion:reduce){.cursor-taotao{transition:none}}
+
+/* 陶陶：桌機跟隨滑鼠，手機角落可點 */
+.cursor-taotao{position:fixed!important;z-index:2147483000!important;width:82px!important;height:112px!important;display:block!important;opacity:1!important;visibility:visible!important;pointer-events:none!important}
+.cursor-taotao-hat{position:absolute;left:7px;top:3px;width:66px;height:22px;border-radius:50%;background:#e2b86f;border:2px solid #a87942;text-align:center;line-height:18px;font-size:16px}
+.cursor-taotao-face{position:absolute;left:14px;top:24px;width:54px;height:48px;border-radius:48%;background:#d99561;border:2px solid #a96843}
+.cursor-taotao-face i{position:absolute;top:16px;width:6px;height:9px;border-radius:50%;background:#51301f}.cursor-taotao-face i:first-child{left:13px}.cursor-taotao-face i:nth-child(2){right:13px}.cursor-taotao-face b{position:absolute;left:22px;top:29px;width:9px;height:6px;border-radius:0 0 9px 9px;background:#783c2d}
+.cursor-taotao-body{position:absolute;left:22px;top:72px;width:40px;height:34px;border-radius:12px;background:#527c91;border:2px solid #365d70;text-align:center;line-height:29px;font-size:20px}
+.cursor-taotao-bubble{position:absolute;bottom:108px;left:-48px;min-width:170px;padding:8px 11px;border-radius:14px;background:#fff8e9;border:1px solid #e6c99e;color:#624832;font-size:12px;font-weight:700;box-shadow:0 4px 14px #0002;opacity:0;visibility:hidden}
+.cursor-taotao:hover .cursor-taotao-bubble,.cursor-taotao.bubble-open .cursor-taotao-bubble{opacity:1;visibility:visible}
+@media(max-width:700px){.cursor-taotao{display:block!important;right:12px!important;bottom:18px!important;left:auto!important;top:auto!important;pointer-events:auto!important;width:70px!important;height:96px!important}}
+/* 集章清單升級成任務卡 */
+.checklist-card{background:linear-gradient(145deg,#fffaf0,#fff);border:2px solid #ecd8bd;border-radius:28px;padding:clamp(1rem,3vw,2rem);position:relative;overflow:hidden}
+.checklist-card:before{content:"✦ 陶陶的觀察任務 ✦";display:block;text-align:center;color:#b7794d;font-weight:800;letter-spacing:.12em;margin-bottom:1.2rem}
+.check-progress-wrap{background:#fff1dc;border:1px solid #f0d7b3;border-radius:18px;padding:1rem}
+.check-progress-meta strong{color:#a85f42;font-size:1.2rem}
+.checklist-card .temp-bar-wrap{height:13px;border-radius:99px;background:#eadfce;overflow:hidden}
+.checklist-card .temp-bar{border-radius:99px;background:linear-gradient(90deg,#9cbd91,#e9ad65)}
+.observation-list{gap:.8rem;margin:1.2rem 0}
+.check-item{position:relative;min-height:92px;align-items:center;gap:1rem;padding:1rem 1.1rem 1rem 3.6rem;border:1.5px solid #ead9c4;border-radius:20px;background:#fff;box-shadow:0 5px 0 #f1e5d5;transition:transform .2s,border-color .2s,background .2s}
+.check-item:before{position:absolute;left:1rem;top:50%;transform:translateY(-50%);width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#fff0dc;color:#a86d42;font-weight:900}
+.observation-list li:nth-child(1) .check-item:before{content:"01"}.observation-list li:nth-child(2) .check-item:before{content:"02"}.observation-list li:nth-child(3) .check-item:before{content:"03"}
+.check-item input[type=checkbox]{width:25px;height:25px;flex:0 0 25px;accent-color:#6d9875;cursor:pointer}
+.check-item strong{font-size:1.05rem;margin-bottom:.2rem}.check-item small{display:block;line-height:1.65;font-size:.88rem}
+.observation-list li.is-complete .check-item{background:#eff7ed;border-color:#9cbe9b;box-shadow:0 5px 0 #dcebd8}
+.observation-list li.is-complete .check-item:before{content:"✓";background:#6d9875;color:white}
+#reset-checklist-btn{display:flex;margin:1rem auto 0}
+@media(max-width:560px){.checklist-card{padding:1rem;border-radius:22px}.check-item{padding:.9rem .85rem .9rem 3.2rem;min-height:88px;gap:.7rem}.check-item small{font-size:.82rem;line-height:1.55}.check-item:before{left:.75rem;width:30px;height:30px}}
