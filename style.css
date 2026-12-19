@@ -975,3 +975,20 @@ body{background:#fff9ef;background-image:radial-gradient(#f5d9b8 1px,transparent
 .reward-lock{font-size:1.8rem}.adventure-reward strong,.adventure-reward small{display:block}.adventure-reward small{margin-top:.2rem;font-size:.8rem;opacity:.8}
 @media(max-width:760px){.adventure-map{grid-template-columns:repeat(2,minmax(0,1fr));padding:1.2rem;gap:.8rem}.adventure-map:before{display:none}.adventure-intro{align-items:flex-start}.clay-guide{flex-basis:82px;width:82px;height:82px}.guide-face{font-size:1.5rem}.guide-cheek{top:46px;width:10px}.guide-cheek.left{left:18px}.guide-cheek.right{right:18px}}
 @media(max-width:520px){.adventure-intro{gap:.8rem}.clay-guide{flex-basis:68px;width:68px;height:68px}.guide-face{font-size:1.2rem}.guide-cheek{top:38px;width:8px}.guide-cheek.left{left:14px}.guide-cheek.right{right:14px}.mission-grid{grid-template-columns:1fr}.mission-heading h3{font-size:1.25rem}.mission-card{padding:.85rem}}
+
+
+/* 陶陶：跟隨滑鼠的浮動導覽員 */
+.cursor-taotao{position:fixed;left:0;top:0;z-index:9998;width:76px;height:104px;pointer-events:none;will-change:transform;opacity:0;transition:opacity .35s ease;filter:drop-shadow(0 7px 8px rgba(74,54,35,.2))}
+.cursor-taotao.is-following{opacity:1}
+.cursor-taotao-face{position:absolute;left:10px;top:22px;width:56px;height:48px;border-radius:48% 48% 44% 44%;background:#d99561;border:2px solid #b97448;z-index:2}
+.cursor-taotao-hat{position:absolute;left:3px;top:12px;width:70px;height:18px;border-radius:50%;background:#d8ad69;border:2px solid #a97a43;z-index:3;text-align:center;font-size:15px;line-height:14px}
+.cursor-taotao-hat:before{content:"";position:absolute;width:38px;height:16px;left:14px;top:-10px;border-radius:50% 50% 15% 15%;background:#c88d51;border:2px solid #a97a43}
+.cursor-taotao-hat span{position:relative;z-index:2}
+.cursor-taotao-face .eye{position:absolute;top:17px;width:6px;height:9px;border-radius:50%;background:#51301f}
+.cursor-taotao-face .eye-left{left:14px}.cursor-taotao-face .eye-right{right:14px}
+.cursor-taotao-face .cheek{position:absolute;top:29px;width:10px;height:6px;border-radius:50%;background:#ef9a86;opacity:.9}
+.cursor-taotao-face .cheek-left{left:5px}.cursor-taotao-face .cheek-right{right:5px}
+.cursor-taotao-face .mouth{position:absolute;left:24px;top:29px;width:9px;height:6px;border-radius:0 0 9px 9px;background:#783c2d}
+.cursor-taotao-body{position:absolute;left:18px;top:65px;width:40px;height:34px;border-radius:12px 12px 15px 15px;background:#527c91;border:2px solid #365d70;text-align:center;line-height:29px;font-size:20px}
+@media(pointer:coarse),(max-width:700px){.cursor-taotao{display:none}}
+@media(prefers-reduced-motion:reduce){.cursor-taotao{transition:none}}
